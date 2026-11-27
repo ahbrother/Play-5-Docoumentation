@@ -235,6 +235,55 @@
         <h1 class="text-lg font-bold p-4" id="sprint_3">3. Sprint</h1>
     </div>
 
+    <div class="grid grid-cols-subgrid col-span-12 p-4 bg-pink-200">
+        <p class="col-span-8">Das Ziel dieser Woche besteht darin, den AxiDraw Plotter live anzusteuern. Für den Moment noch so einfach wie möglich, mit dem Hintergedanken, dass sich so dann schlussendlich Daten einbinden lassen oder generative Plots entsehen könnten. Gleichzeitig will ich weiter mit dem CNC-Plotter experimentieren.</p>
+    </div>
+
+    <div class="grid grid-cols-subgrid col-span-12 gap-y-2 bg-pink-200 p-4">
+
+            <p class="col-span-4 pr-2">Metallplatte Plotten. Hierfür wurde ein Spitzmeissel aus Metall eingespannt. Die Unterlage besteht aus einer gebrauchten Offset-Druckplatte. Diese musste ein wenig zugeschnitten werden und fest an der holzigen Unterlage verschraubt werden, da der Plotter hier viel Kraft aufbaut und dadurch die ganze Platte verschieben würde.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/CNC-Plotter_Sprint31.jpg" />
+
+            <p class="col-span-4 pr-2">Während dem Plot entstanden ständig kleine Metallspäne. Die Sorge, dass diese den Plot behindern könnten, hat sich als falsch entpuppt. Einzig die kleinen Überbleibsel beim Start/Ende einer Linie waren etwas mühsam zu entfernen.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/CNC-Plotter_Sprint35.jpg" />
+
+            <p class="col-span-4 pr-2">Nahaufnahme des Plots. Die Linien sind schon ziemlich nah aneinander, viel näher geht wohl nicht mehr. Auch mit 150% Geschwindigkeit sind die Linien noch schön rausgekommen.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/CNC-Plotter_Sprint38.jpg" />
+
+            <p class="col-span-4 pr-2">Hier sieht man, dass der Plotter teilweise noch nicht hoch genug gefahren ist. Da man bei diesem Plotter die Höhe einstellen kann, liesse sich das Grundsätzlich vermeiden, kostet dann aber auch immer mehr Zeit. Im Vergleich zum AxiDraw Plotter kann man hier im Programm sehr viel steuern. So lassen sich Plots unterbrechen und ab einer gewissen %Zahl des Plots wieder starten (z.B bei 23.73%). Somit kann man vor zu überprüfen, wie gut die Maschine eingestellt ist und Änderungen vornehmen.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/CNC-Plotter_Sprint314.jpg" />
+
+            <p class="col-span-4 pr-2">Einblick in das Stuerungsprogramm des CNC-Plotters. Im Vergleich zum AxiDraw Plotter hat man hier extrem viel mehr möglichkeiten, da die Maschine von einer CNC-Fräse zum Penplotter umgebaut wurde und nur mit einer Professionellen CNC-Software gesteuert werden kann. </p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/CNC-Plotter_Sprint34.jpg" />
+            
+            <p class="col-span-4 pr-2">Weitere Python Tests, hier insbesondere die unterschiedlichen Hershey-Fonts, sowie die Platzierung auf dem Papier. Dieses Script wurde selbst geschrieben, um die Funktionsweise besser zu verstehen.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/Sprint3_Plots2.jpg" />
+
+            <p class="col-span-4 pr-2">Zeichnungs-Interface von Matplotlib. Dank dieser Library war es mir möglich, eine Canvas zu erstellen, auf welcher ich mit der Maus zeichnen kann, und der Plotter diese direkt ausführt. Dadurch wird der Plotter durch "live" Input gesteuert. Um das ganze relativ einfach zu halten wollte ich zuerst mit der Maus als input arbeiten. Das ganze Skript basiert in diesem Fall auf Python. Dies ist zwar relativ sauber, da ich in Python allerdings so versiert bin wohl auch nicht die Endlösung.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/mousePlotsInterface.png" />            
+
+            <p class="col-span-4 pr-2">Testpapier. Dies sind alles Python Skripts, welche mir helfen sollten den Aufbau und die Funktion von der AxiDraw Python API besser zu verstehen. Als erstes war der Input ein fertiges SVG, dann kam Text, welcher direkt in das Skript geschrieben wurde und schlussendlich die Maus als Input. Bei letzterem stimmten die einzelnen Parameter lange nicht, was zu einem Verzogenen Output führte. Durch linksklick mit der Maus an der jeweiligen Position wird der Startpunkt definiert, mit einem zweiten Klick der Endpunkt.</p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/Sprint3_Plots1.jpg" />
+
+            <p class="col-span-4 pr-2">Basierend auf dem gleichen Prinzip wie oben, hier eine Lösung in p5.js. Hierfür wird ein p5.js sketch als Input, ein Node.js als Server und Python als Kommunikation zwischen dem Server und dem Plotter verwendet. Der p5-sketch steht, via Terminal wird der Node.js Server gestartet und anschliessend das Python skript gestartet. Dieses verwendet hört via den Server auf den p5.js Sketch. Dieser ist in diesem Falle eine grössengetreue Canvas (auf das Papier angepasst), auf welcher mit der mousePos punkte gezeichnet werden. Mit gedrückter "l" oder "L" Taste, kann man direkt eine Linie ziehen. </p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/Sprint3_Plots3.jpg" />
+
+            <p class="col-span-4 pr-2">Basierend auf dem gleichen Prinzip wie oben, hier eine Lösung in p5.js. Hierfür wird ein p5.js sketch als Input, ein Node.js als Server und Python als Kommunikation zwischen dem Server und dem Plotter verwendet. Der p5-sketch steht, via Terminal wird der Node.js Server gestartet und anschliessend das Python skript gestartet. Dieses verwendet hört via den Server auf den p5.js Sketch. Dieser ist in diesem Falle eine grössengetreue Canvas (auf das Papier angepasst), auf welcher mit der mousePos punkte gezeichnet werden. Mit gedrückter "l" oder "L" Taste, kann man direkt eine Linie ziehen. </p>
+            <img class="col-span-8 col-start-5" src="./assets/Process/FacesideBySide.jpg" />
+
+    </div>
+
+    <div class="bg-pink-400 grid grid-cols-subgrid col-span-12 p-4">
+        <p class="underline text-lg col-span-12">SOCIAL MEDIA</p>
+
+        <div class="grid grid-cols-subgrid col-span-12 gap-2">
+        <img class=" col-span-4 h-160 w-full" src="./assets/SocialMedia/p5jsToPyPlotter_Process3.png"/>
+        <img class=" col-span-4 h-160 w-full" src="./assets/SocialMedia/CNC-Plotter_Sprint310.jpg"/>
+        <img class=" col-span-4 h-160 w-full" src="./assets/SocialMedia/CNC-Plotter_Sprint39.jpg"/>
+        
+        </div>
+    </div>
+
    <!-- *********************** Woche 4 ************************** -->
     <div class="bg-black text-white col-span-12">
         <h1 class="text-lg font-bold p-4" id="sprint_4">4. Sprint</h1>
