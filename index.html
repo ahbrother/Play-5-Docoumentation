@@ -304,7 +304,7 @@
         </div>
 
         <!-- ****************** REFLEXION ************************ -->
-           <h1 class="col-span-12 text-lg font-bold underline">Reflexion 2. Sprint</h1>
+           <h1 class="col-span-12 text-lg font-bold underline">Reflexion 3. Sprint</h1>
 
         <p class="col-span-2">Was war mein Sprintziel und habe ich es erreicht?</p>
         <p class="col-span-2">Welche Vignetten sind entstanden?</p>
@@ -348,14 +348,22 @@
         <img class="col-span-8" src="/assets/Process/Metal_Patterns_Light10.jpg" alt="Metal-Plate pattern tests" />
         <p class="col-start-9 col-span-4 pl-2">Durch das Einstechen des Metall-meissel in die Unterlage entstehen viele kleine Ablagerungen, welche nach dem Plot spürbar zurückbleiben. </p> 
 
+
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess1.png" alt="Inkscape madness" />
+        <p class="col-span-4">Irgend ein Missklick in Inkscape. Sind eigentlich alles Pfade, keine Ahnung was dann genau passiert ist. Das Ziel der Operation war, die Masken auf die Pfade anzuwenden, damit die Pfade bei der Maske geschnitten werden.</p>
+
         <img class="col-span-8" src="/assets/Process/liveDataTest_Seite_1.jpg" alt="loaded data plot" />
         <p class="col-start-9 col-span-4 pl-2">Erster "live" Plot, bei welchem die Daten direkt in p5.js geladen und gezeichnet werden. Als Datengrundlage dient ein Datensatz des BAG über die Infektionskrankheit EHEC. Hier wird ein Wert als Linienlänge gezeichnet. Das p5.js File ist so aufgebaut, dass wir zum einen eine Canvas haben, auf welcher wir das Ergebnis am Laptop sehen, welches aber keine Informationen an den Plotter sendet. Dies geschieht in einer zweiten Funktion. Dadurch kann das Resultat stets überprüft und angepasst werden bevor man beginnt zu Plotten. Technisch gesehen wäre dies allerdings nicht nötig und kann auch zu Fehlern führen wir hier erkennbar wird. <br> Eigentlich wollte ich 3 unterschiedliche Ausschnitte aus dem Datensatz zeichnen (jeweils die gleiche Anzahl an Linien aber mit anderen Werten). Dies ist durch ändern der Indexposition im for-loop möglich. Allerdings habe ich hier die Position lediglich im for-loop für die Darstellung am Laptop geändert und nicht im Loop, welcher die Informationen an den Plotter sendet.</p> 
 
         <img class="col-span-8" src="/assets/Process/liveDataTest_Seite_2.jpg" alt="loaded data plot" />
         <p class="col-start-9 col-span-4 pl-2">Hier zur überprüfung ob wirklich alles funktioniert: Der gleiche Code von oben, dasselbe Prinzip, gleicher Datensatz. Im Unterschied zum Plot oben, habe ich hier am rechten Ort im Code die Änderungen vorgenommen. die erste Spalte zeigt die Werte der ersten 100 Datenpunkten, die zweite Spalte die Werte der Datenpunkte 400 – 500. Der Versatz in der zweiten Spalte ist darauf zurückzuführen, dass der Plotter in der Zeile oberhalb viel zu weit gefahren ist, was zu einer unfreiwilligen Neukalibrierung des Plotters führte. Davon abgesehen bin ich mit dem Ergebnis sehr zufrieden.</p> 
 
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess3.png" alt="Inkscape madness" />
+        <p class="col-span-4 col-start-9 pl-2">Screen Output in p5.js. Unten der Tatsächliche Plot. Grundsätzlich wäre es möglich, den Farben eine eigene Ebene zuzuweisen. Dies würde es ermöglichen, beim Plot nach Farbe zu Plotten, sobald eine Farbe fertig ist den Stift zu wechseln und dadurch einen mehrfarbigen Plot zu erreichen.</p>
+
+
         <img class="col-span-8" src="/assets/Process/EHEC_trendPlot.jpg" alt="loaded data plot" />
-        <p class="col-start-9 col-span-4 pl-2">Hier nochmals ein live-plot aus dem gleichen Datensatz, allerdings mit anderen Werten. Hier wird der jeweilige Trend dargestellt, ob er steigt oder fällt. In diesem Fall wird über den ganzen Datensatz geloopt, da allerdings recht viele Datenpunkte fehlen, wurden lediglich ca. 190 Werte gefunden, welche tatsächlich Dargestellt werden können. <br>Das Format für die Bildschirm-Vorschau muss noch ein wenig angepasst werden, damit es genau mit dem Papier übereinstimmt.</p> 
+        <p class="col-start-9 col-span-4 pl-2">Hier nochmals ein live-plot aus dem gleichen Datensatz, allerdings mit anderen Werten. Hier wird der jeweilige Trend dargestellt, ob er steigt oder fällt. In diesem Fall wird über den ganzen Datensatz geloopt, da allerdings recht viele Datenpunkte fehlen, wurden lediglich ca. 190 Werte gefunden, welche tatsächlich Dargestellt werden können. <br>Das Format für die Bildschirm-Vorschau muss noch ein wenig angepasst werden, damit es genau mit dem Papier übereinstimmt. Gut erkennbar im Vergleich zum Bild oben.</p> 
     </div>
 
     <!-- *********************** HIGHRES ************************** -->
@@ -371,12 +379,88 @@
         <img class="col-span-4 h-80" src="assets/HighRes/Metal_Patterns_Light12.jpg" alt="" />
         <img class="col-span-4 h-80" src="assets/HighRes/Metal_Patterns_Light13.jpg" alt="" />
         <img class="col-span-4 h-80" src="assets/HighRes/Metal_Patterns_Light15.jpg" alt="" />
+
+        <!-- ****************** REFLEXION SPRINT 4 ****************** -->
+          <h1 class="col-span-12 text-lg font-bold underline">Reflexion 4. Sprint</h1>
+
+        <p class="col-span-2">Was war mein Sprintziel und habe ich es erreicht?</p>
+        <p class="col-span-2">Welche Vignetten sind entstanden?</p>
+        <p class="col-span-2">Was habe ich über meinen Skill gelernt?</p>
+        <p class="col-span-2">Was hat nicht funktioniert oder blockiert mich?</p>
+        <p class="col-span-2">Was habe ich aus dem Mentorat mit dem Fachmentor mitgenommen?</p>
+        <p class="col-span-2">Was ist mein Sprintziel für die nächste Woche?</p>
+
+        <p class="col-span-2">Mein Ziel für diesen Sprint war es, zum einen besser zu verstehen, wie die Kommunikation zwischen meinen p5sketches, dem Node.js Server, Python/Terminal und dem Plotter funktioniert. Zusätzlich wollte ich den Einfluss der Gravurrichtung im Zusammenhang mit Licht erforschen, um besser zu verstehen, wie man dieses Element für eine Metall-Gravur nutzen kann. Das erste Ziel habe ich nicht komplett erfüllt, das zweite im Grunde schon, würde aber auch hier gerne noch mehr Tests machen.</p>
+
+        <p class="col-span-2">Die Hauptvignette wurde das Untersuchen von Gravur-Richtung und Lichteinfluss. Die Art und weise wie man etwas Graviert oder Mustern auch eine Füllung mitgibt, macht extrem was aus um im Endprodukt stärkere Kontraste zu schaffen und so das Subjekt mehr hervorzuholen. Um den Workflow zwischen p5.js und AxiDraw Plotter besser zu verstehen, habe ich Daten direkt in p5.js geladen, etwas gezeichnet und dies dann mehr oder weniger live gedruckt. Hier wollte ich beweisen, dass mit demselben Code ein unterschiedlicher Output entstehen kann, je nach dem wie die Daten aussehen.</p>
+
+        <p class="col-span-2">Die Aufbereitung einer sauberen SVG Datei kann sehr mühsam werden, insbesondere wenn man mit Musterfüllungen arbeiten möchte. Dies hauptsächlich aus dem Grund, dass das Prinzip von Masken kaum auf Pfade angewendet werden kann. Meiner Einschätzung nach sollte dies nicht so kompliziert sein und gute Tools sollten zur Verfügung stehen.</p>
+
+        <p class="col-span-2">Die Aufbereitung des Musterfiles für die Metall-Gravur ging einiges länger als geplant. Da ich im Prozess realisierte, dass wohl auch dieses Ergebniss kaum meinen Wünschen entsprechen wird, habe ich es nicht so weit ausgearbeitet wie ich gerne hätte.</p>
+
+        <p class="col-span-2">Manchmal braucht es einen Fokus und eine menge Zeit auf ein Nebenaspekt, um am Ende schneller und sauberer Arbeiten zu können. Das Werkzeug kann den Output stark beeinflussen und prägen. Dies muss weder als positiv noch als negativ betrachtet werden, vielmehr muss man sich der Tatsache bewusst sein und persönlich einen guten Umgang damit finden.</p>
+
+        <p class="col-span-2">Um in der Zukunft effizienter und sauberer Arbeiten zu können, befasse ich mich nächste Woche mit Code Fragmentierung und sauberen Praktiken im Code. Auch wenn es jetzt etwas Zeit beansprucht, wird es sich auf lange Sicht sicherlich auszahlen. Zusätzlich will ich den statischen Datensatz mit einer API ersetzen und somit wirklich live Daten plotten.</p>  
     </div>
+
 
     <!-- *********************** Woche 5 ************************** -->
     <div class="bg-black text-white col-span-12">
         <h1 class="text-lg font-bold p-4" id="sprint_5">5. Sprint</h1>
     </div>
+
+    <div class="grid grid-cols-subgrid col-span-12 bg-blue-200 p-4">
+        <p class="col-span-8">Ziel dieser Woche ist es, Code Fragmeniterung zu Untersuchen und beginnen Anzuwenden, sowie live Daten via API zu plotten.</p>
+
+    </div>
+
+        <div class="grid grid-cols-subgrid col-span-12 bg-blue-200 p-4 gap-2">
+
+
+        <p class="col-span-4">Erster Versuch mit Live Daten zu Arbeiten. Als Input wird hier eine API der Stadt St.Gallen verwendet, welche die Parkhäuser der Stadt darstellt und zeigt, welches Parkhaus wie stark belegt ist, wie viel Kapazität es hat und welche Art von Parkplätzen in welcher Anzhal vorhanden sind. Hier wurde lediglich getestet, ob die Daten richtig geladen werden.<br><a class="underline" href="https://daten.stadt.sg.ch/api/explore/v2.1/catalog/datasets/freie-parkplatze-in-der-stadt-stgallen-pls/records/?lang=de&limit=10&offset=0">Hier der Link zur API</a><br><a class="underline" href="https://daten.stadt.sg.ch/explore/assets/freie-parkplatze-in-der-stadt-stgallen-pls/">Hier die Dokumentation der Stadt</a> </p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess2.png" alt="API Test" />
+
+        <p class="col-span-4">Die aktuellen Daten der Parkhäuser. Die Balken repräsentieren die Anzahl der freien Parkplätze im jeweiligen Parkhaus. Ein freier Platz wird durch einen Pixel dargestellt. Hat es keine freien Parkplätze, wird ein blauer Kreis gezeichnet.</p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess4.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Um zu überprüfen ob alles stimmt, und eine bessere Orientierung zu haben, werden hier jeweils die freien Parkpülätze noch als Zahl dargestellt.</p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess5.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Um die Daten aktuell zu behalten, wurde hier eine Update Funktion eingebaut. Durch Tastatur-Input werden die Daten neu gefetcht. Dies löst gleichzeitig die Visualisierung nochmals aus, wodurch ein zweiter Block mit aktualisierten Werten entsteht. Hier kommt die Thematik der Code Fragmentierung zu vollem Zug. Durch Aufteilen des Codes in mehrere kleine Happen wird dieser zum einen Übersichtlicher und ermöglicht gleichzeitig auch ein einfacheres und gezielteres Aufrufen von Funktionen. </p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess7.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Um die Code Fragmentierung besser zu verstehen, habe ich hier versucht einmal alle Daten zu laden, und diese dann in einer zweiten Funktion aufzurufen. Um nicht unnötig viel Zeit zu verschwenden habe ich hier lediglich mit der Console gearbeitet. Die Consolen-Funktion wird hier im for-loop, in welchem ich die Daten lade aufgerufen. Wie ich später noch merken werde, macht es aber mehr Sinn, alle nötigen Daten global bereitzustellen. Dies ist hier noch nicht wirklich der Fall.</p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess9.png" alt="console.log" />
+
+        <p class="col-span-4">Im Unterschied zur Visualisierung oben, wird hier mit jedem neuem Fetch die Visualisierung an der gleichen Stelle neu gezeichnet. Das bedeutet, dass bestehende Linien überzeichnet werden, was aber auch zu interessanten Ergebnissen führt. Jede Linie steht für ein Parkhaus.</p>
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess8.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Hier Plott des oben abgebildeten Codes. Hier schön zu erkennen, wie gewisse Teile durch mehrfaches überplotten dünkler werden.</p>
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess2.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Der Effekt am Screen, welcher mit reduzierter Transparenz entsteht, kann mit dem Plotter nur zu einem gewissen Grad erreicht werden. </p>
+        <img class="col-span-8" src="/assets/Process/LiveAPIVerlauf.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Um ein besseres Verständnis für die unterschiedlichen Kapazitäten und Verhältnisse zu erlangen, habe ich hier jeweils pro Parkhaus ein Rechteck mit dem total an Verfügbaren Parkplätzen gezeichnet. Dies wird nur ein mal gezeichnet, danach werden nur noch die horizontalen Linien gezeichnet. Diese Repräsentieren nach wie vor die freien Parkplätze, die Position gibt hier den Hinweis auf die freie Kapazität. Je weiter rechts die Striche sind, desto mehr freie Parkplätze hat es in dem Parkhaus.<br>Folglich machen die Linien, welche sich ausserhalb der Boxen befinden keinen Sinn. Es dauerte eine gute Weile, bis ich Begriff, dass die Parkhäuser bei neuen Fetches anderst angeordnet werden. Die Positionierung erscheint mir hier willkürlich. Das heisst, die Daten müssen zuerst anhand einer Konstante (wie z.B der Name), geordnet werden.</p>
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Hier die Überarbeitete Version. Die Daten werden nun bei jedem Fetch nach dem Namen sortiert, wodurch sichergestellt wird, dass die Visualisierung korrekt bleibt. Als Stift diente hier ein GELLYROLL moonlight 10 sakura Stift. Bei diesem fliesst die Tinte in der Regel sehr gut, was mit der Zeit und dem mehrfachen überplotten an derselbten Stelle zu einem haptisch spürbaren Auftrag führte. Ich denke diese Eigenschaft macht das ganze gleich nochmals Interessanter. Hier wurde der Stift wohl nicht ideal eingespannt, die Unterlage ist ebenfalls nicht perfekt eben, was zu den ungeplanten Verbindungen bei den unteren Balken führten. Auch wenn diese im Falle einer Datenvisualisierung im Grunde eher störend sind, da sie keinen Informationsgehalt repräsentieren, finde ich es allgmein als eine sympathische Eigenschaft des Plotters. Genau durch diese speziellen Vorfälle und Eigenheiten gewinnt der Plotter meiner Meinung nach etwas, was mit einem herkömmlichen Drucker nicht möglich wäre.</p>
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Auch hier hat der Plot nicht ideal Funktioniert, kreiert aber visuell etwas sehr spannendes. Gerade die unterbrochene obere Linie der rechtecke sowie die Tintenkleckse aka "Pooling", machen den Plot visuell viel spannender.</p>
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess5.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Neue Darstellung desselben Datensatzes. Hier wird versucht, die Entwicklung über Zeit klarer Darzustellen. Dafür wird jeweils pro Fetch ein neues Rechteck gezeichnet, welches um einen gewissen Wert in der Höhe wächst. Das heisst auf der y-Achse haben wir die zeitliche Veränderung, auf der x-Achse die Anzahl freier Parkplätze. <br>Aus Platzgründen werden hier nur jeweils 4 Parkhäuser dargestellt.</p>
+        <img class="col-span-8" src="/assets/Process/PHStGallenQuadrat1.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+
+        <p class="col-span-4">Gleicher Plot wie oben, aber längerer Zeitintervall zwischen den Fetches. Dieser wird durch die Javascript Funktion setIntervall gesteuert. Dieser gibt man die auszuführende Funktion (z.B fetchData()), sowie den gewünschten Zeitraum mit. Als Zeitelement werden millisekunden verwendet, welche man hochrechnen kann. Will man alle 5 Minuten einen Fetch sähe das folgendermassen aus: setInterval(fetchData(), 5 * 60 * 1000). Dadurch kann man den Code im Hintergrund laufen lassen und bekommt so einen automatisierten Output.</p>
+        <img class="col-span-8" src="/assets/Process/PHStGallenQuadrat4.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        
+        <p class="col-span-4">Nochmals dasselbe wie oben, hier beträgt der Intervall eine Viertelstunde. Hier wird die Entwicklung einiges deutlicher Sichtbar.</p>
+        <img class="col-span-8" src="/assets/Process/PHStGallenQuadrat3.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+
+
 
     </div>
 
