@@ -1,63 +1,10 @@
 # overall
-This Website is supposed to be an easy and fun way to explore creative Coding aswell as Web-Developement and perhaps in the future even Web-Design. The idea is to do short or long sprints in creative coding, in order to explore and get better at p5js. The focus there is not to get a single, perfect project, but rather a lot of projects, where i explore old and new concepts and learn new things on the go.
-In this file i also have multiple kind of things going on, to further explore VS-Code and Git. Through that i hope to understand and learn more about web-developement and how i can build a file, maybe in the future even how to organize such a file in a clever and clean way. But thats for later, when there is more stuff going on :)
-The whole thing is set up with the min.js library and included the tailwind cli, so i can work offline and am not dependet on internet access.
+Dokumentation des Moduls Play-5 im BA Data Design + Art an der Hochschule Luzern. Das Modul zielt darauf ab, Skills zu vertiefen oder erlernen, welche wir für die BA-Arbeit benötigen können. Es gibt Raum zum Experimentieren, Ausprobieren, Scheitern, Ideen Überwerfen, neues zu Lernen sowie Herangehensweise und Methodik zu reflektieren. Das Modul dauert 6 Wochen, wobei eine Woche der reinen Inpsiration dient. Die Ergegnisse dieser Woche sind in einem separaten Ordner abgelegt. Weiter ist es in 5 Sprints unterteilt, wobei pro Sprint-Woche ein Sprintziel und Plan entwickelt wird. Am Ende jeder Woche steht eine Reflektion des Sprints, was hat funktioniert, was nicht, was steht noch an?
+Im Grunde steht der Prozess im Fokus, weniger ein fertiger Output.
 
-# important!!
-## starting tailwindcss (required each day, when starting to work)
-npx @tailwindcss/cli -i input.css -o output.css --watch
+# zur Website
+Die Webseite beruht auf einem Test, in welchem ich kurze creative Coding skills festhalten wollte. Dabei entstand ein Grundgerüst für eine einfache Webseite, wobei wichtig war, dass ich offline daran arbeiten kann. Die Webseite ist pures HTML, als CSS wurde Tailwind CSS eingebettet. Ich will diese Chance nutzen, um Webentwicklung Skills zu vertiefen, insbesondere die Verwendung von purem HTML ohne Framework wie Svelte. Dies beudeutet zwar mehr Arbeit, ist aber eine gute Chance um die Basics besser zu verstehen. 
 
-# what is going on?
-## assets folder
-a folder to store needed assets like data, images, etc.
+## Um was gehts?
+Inhaltlich beschäftige ich mich in diesen 5 Wochen mit PenPlottern. Ich will mit Ihnen experimentieren, ihre Eigenschaften, sträken und schwächen erforschen und schauen wohin mich die Reise führt.
 
-## css folder, style css
-original, base css from the html site if i'm correct. here i could also add my own CSS classes if i would want to. probably not the best idea since it would like concurrent with tailwinds classes.
-
-## js folder
-here we have our javascript library. i'm currently using the p5.min library, since it allows me to work offline. 
-
-## output folder
-here we save output from the different sketches. since i originally planned to work with different sketches, it was meant to be a place where i can store output. 
-Currently probably more kind of a process-folder, where i can see how the different sketches were created.
-
-## Jupiter Notebook
-here i have a Jupiter notebook, which was used to turn a CSV file into a JSON, which is my prefered way to work with data.
-
-## index html
-the structure of the website. initally used only to look at the different sketches (originally there was no plan to combine them into one website). 
-Now this is the place where we combine everything and give it structure.
-
-## input css
-only used to load tailwind css
-
-# sketches folder
-contains all sketches, for better overview
-
-## circles
-basically drawing a single circle with a stroke on a black background. the circle grows and shrinks with the noise and frameCount functions. it follows the mouseY pos, and through the blendMode function we get the interesting look.
-
-## interactiveLines
-after working with lines in two other projects, i wanted to add interaction to the lines. this sketch is not dependent on data, but is rather an experiment on how to add interaction. Also important to notice how to combine mulitple functions with instance modes.
-
-## LinesSketch
-first sketch to work with lines only. wanted to combine them with data and see how i could animate them. dont like it at all, so it is currently not displayed.
-
-## newLines
-continuation from LinesSketch. Also displaying real data, but without the animation. was trying to explore, how i could display mainly one specific part of the data (trends), using only one form. 
-
-## output css
-tailwind's watcher updates automatically which classes are applied to the website and loads them here. DO NOT MODIFY! 
-
-## sketch.js
-first sketch, using only the rectangle as a form.
-i started with a simple rect, added data to it and eventually even moved to the 3D Sphere using WEBGL.
-    here the rect turns into a box, but the principle remains the same.
-    just figured out that one can even use light in webgl, which is amazing!
-
-
-# notes:
-## putting multiple sketches into one "website"
-to do so, we need to give each sketch an individual id (f.e: canvas1). then inside the html we load the id's inside multiple divs. and also load all the sketches i want with the script tag.
-but then i also have to change all my sketches so they work with instance modes (p.stroke, p.circle, etc..)
-check out codeSprint_Michi_1709
