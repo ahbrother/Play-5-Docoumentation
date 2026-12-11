@@ -364,6 +364,29 @@
 
         <img class="col-span-8" src="/assets/Process/EHEC_trendPlot.jpg" alt="loaded data plot" />
         <p class="col-start-9 col-span-4 pl-2">Hier nochmals ein live-plot aus dem gleichen Datensatz, allerdings mit anderen Werten. Hier wird der jeweilige Trend dargestellt, ob er steigt oder fällt. In diesem Fall wird über den ganzen Datensatz geloopt, da allerdings recht viele Datenpunkte fehlen, wurden lediglich ca. 190 Werte gefunden, welche tatsächlich Dargestellt werden können. <br>Das Format für die Bildschirm-Vorschau muss noch ein wenig angepasst werden, damit es genau mit dem Papier übereinstimmt. Gut erkennbar im Vergleich zum Bild oben.</p> 
+
+        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess8.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Im Unterschied zur Visualisierung oben, wird hier mit jedem neuem Fetch die Visualisierung an der gleichen Stelle neu gezeichnet. Das bedeutet, dass bestehende Linien überzeichnet werden, was aber auch zu interessanten Ergebnissen führt. Jede Linie steht für ein Parkhaus.</p>
+
+
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess2.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Hier Plott des oben abgebildeten Codes. Hier schön zu erkennen, wie gewisse Teile durch mehrfaches überplotten dünkler werden.</p>
+
+
+        <img class="col-span-8" src="/assets/Process/LiveAPIVerlauf.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Der Effekt am Screen, welcher mit reduzierter Transparenz entsteht, kann mit dem Plotter nur zu einem gewissen Grad erreicht werden. </p>
+ 
+
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Um ein besseres Verständnis für die unterschiedlichen Kapazitäten und Verhältnisse zu erlangen, habe ich hier jeweils pro Parkhaus ein Rechteck mit dem total an Verfügbaren Parkplätzen gezeichnet. Dies wird nur ein mal gezeichnet, danach werden nur noch die horizontalen Linien gezeichnet. Diese Repräsentieren nach wie vor die freien Parkplätze, die Position gibt hier den Hinweis auf die freie Kapazität. Je weiter rechts die Striche sind, desto mehr freie Parkplätze hat es in dem Parkhaus.<br>Folglich machen die Linien, welche sich ausserhalb der Boxen befinden keinen Sinn. Es dauerte eine gute Weile, bis ich Begriff, dass die Parkhäuser bei neuen Fetches anderst angeordnet werden. Die Positionierung erscheint mir hier willkürlich. Das heisst, die Daten müssen zuerst anhand einer Konstante (wie z.B der Name), geordnet werden.</p>
+
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Hier die Überarbeitete Version. Die Daten werden nun bei jedem Fetch nach dem Namen sortiert, wodurch sichergestellt wird, dass die Visualisierung korrekt bleibt. Als Stift diente hier ein GELLYROLL moonlight 10 sakura Stift. Bei diesem fliesst die Tinte in der Regel sehr gut, was mit der Zeit und dem mehrfachen überplotten an derselbten Stelle zu einem haptisch spürbaren Auftrag führte. Ich denke diese Eigenschaft macht das ganze gleich nochmals Interessanter. Hier wurde der Stift wohl nicht ideal eingespannt, die Unterlage ist ebenfalls nicht perfekt eben, was zu den ungeplanten Verbindungen bei den unteren Balken führten. Auch wenn diese im Falle einer Datenvisualisierung im Grunde eher störend sind, da sie keinen Informationsgehalt repräsentieren, finde ich es allgmein als eine sympathische Eigenschaft des Plotters. Genau durch diese speziellen Vorfälle und Eigenheiten gewinnt der Plotter meiner Meinung nach etwas, was mit einem herkömmlichen Drucker nicht möglich wäre.</p>
+
+
+        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess5.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Auch hier hat der Plot nicht ideal Funktioniert, kreiert aber visuell etwas sehr spannendes. Gerade die unterbrochene obere Linie der rechtecke sowie die Tintenkleckse aka "Pooling", machen den Plot visuell viel spannender.</p>
+
     </div>
 
     <!-- *********************** HIGHRES ************************** -->
@@ -431,23 +454,7 @@
         <p class="col-span-4">Um die Code Fragmentierung besser zu verstehen, habe ich hier versucht einmal alle Daten zu laden, und diese dann in einer zweiten Funktion aufzurufen. Um nicht unnötig viel Zeit zu verschwenden habe ich hier lediglich mit der Console gearbeitet. Die Consolen-Funktion wird hier im for-loop, in welchem ich die Daten lade aufgerufen. Wie ich später noch merken werde, macht es aber mehr Sinn, alle nötigen Daten global bereitzustellen. Dies ist hier noch nicht wirklich der Fall.</p>
         <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess9.png" alt="console.log" />
 
-        <p class="col-span-4">Im Unterschied zur Visualisierung oben, wird hier mit jedem neuem Fetch die Visualisierung an der gleichen Stelle neu gezeichnet. Das bedeutet, dass bestehende Linien überzeichnet werden, was aber auch zu interessanten Ergebnissen führt. Jede Linie steht für ein Parkhaus.</p>
-        <img class="col-span-8" src="/assets/Process/LiveAPI_PlotsProcess8.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
-
-        <p class="col-span-4">Hier Plott des oben abgebildeten Codes. Hier schön zu erkennen, wie gewisse Teile durch mehrfaches überplotten dünkler werden.</p>
-        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess2.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
-
-        <p class="col-span-4">Der Effekt am Screen, welcher mit reduzierter Transparenz entsteht, kann mit dem Plotter nur zu einem gewissen Grad erreicht werden. </p>
-        <img class="col-span-8" src="/assets/Process/LiveAPIVerlauf.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
-
-        <p class="col-span-4">Um ein besseres Verständnis für die unterschiedlichen Kapazitäten und Verhältnisse zu erlangen, habe ich hier jeweils pro Parkhaus ein Rechteck mit dem total an Verfügbaren Parkplätzen gezeichnet. Dies wird nur ein mal gezeichnet, danach werden nur noch die horizontalen Linien gezeichnet. Diese Repräsentieren nach wie vor die freien Parkplätze, die Position gibt hier den Hinweis auf die freie Kapazität. Je weiter rechts die Striche sind, desto mehr freie Parkplätze hat es in dem Parkhaus.<br>Folglich machen die Linien, welche sich ausserhalb der Boxen befinden keinen Sinn. Es dauerte eine gute Weile, bis ich Begriff, dass die Parkhäuser bei neuen Fetches anderst angeordnet werden. Die Positionierung erscheint mir hier willkürlich. Das heisst, die Daten müssen zuerst anhand einer Konstante (wie z.B der Name), geordnet werden.</p>
-        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
-
-        <p class="col-span-4">Hier die Überarbeitete Version. Die Daten werden nun bei jedem Fetch nach dem Namen sortiert, wodurch sichergestellt wird, dass die Visualisierung korrekt bleibt. Als Stift diente hier ein GELLYROLL moonlight 10 sakura Stift. Bei diesem fliesst die Tinte in der Regel sehr gut, was mit der Zeit und dem mehrfachen überplotten an derselbten Stelle zu einem haptisch spürbaren Auftrag führte. Ich denke diese Eigenschaft macht das ganze gleich nochmals Interessanter. Hier wurde der Stift wohl nicht ideal eingespannt, die Unterlage ist ebenfalls nicht perfekt eben, was zu den ungeplanten Verbindungen bei den unteren Balken führten. Auch wenn diese im Falle einer Datenvisualisierung im Grunde eher störend sind, da sie keinen Informationsgehalt repräsentieren, finde ich es allgmein als eine sympathische Eigenschaft des Plotters. Genau durch diese speziellen Vorfälle und Eigenheiten gewinnt der Plotter meiner Meinung nach etwas, was mit einem herkömmlichen Drucker nicht möglich wäre.</p>
-        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
-
-        <p class="col-span-4">Auch hier hat der Plot nicht ideal Funktioniert, kreiert aber visuell etwas sehr spannendes. Gerade die unterbrochene obere Linie der rechtecke sowie die Tintenkleckse aka "Pooling", machen den Plot visuell viel spannender.</p>
-        <img class="col-span-8" src="/assets/Process/ParkhausStGallenProzess5.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+       
 
         <p class="col-span-4">Neue Darstellung desselben Datensatzes. Hier wird versucht, die Entwicklung über Zeit klarer Darzustellen. Dafür wird jeweils pro Fetch ein neues Rechteck gezeichnet, welches um einen gewissen Wert in der Höhe wächst. Das heisst auf der y-Achse haben wir die zeitliche Veränderung, auf der x-Achse die Anzahl freier Parkplätze. <br>Aus Platzgründen werden hier nur jeweils 4 Parkhäuser dargestellt.</p>
         <img class="col-span-8" src="/assets/Process/PHStGallenQuadrat1.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
@@ -458,7 +465,84 @@
         
         <p class="col-span-4">Nochmals dasselbe wie oben, hier beträgt der Intervall eine Viertelstunde. Hier wird die Entwicklung einiges deutlicher Sichtbar.</p>
         <img class="col-span-8" src="/assets/Process/PHStGallenQuadrat3.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Hier zum ersten mal geplottet. Schön zu erkennen wie der Stift langsam austrocknet, da die Zeit zwischen den Fetches zu lange dauert.</p>
+        <img class="col-span-8" src="/assets/Process/PreasiPlots1.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Im Grunde ein Live API Plot. Hier wurde bewusst nur mit Zahlen gearbeitet. Da Text aber meist relativ lange braucht um zu Plotten, verging bereits zu viel Zeit mit der Beschriftung auf der linken Seite, als das die Daten live geplottet werden hätten können. Die neuen Daten aus den letzten Fetches werden jeweils in einem Array gespeichert und in der korrekten Reihenfolge geplottet, sobald der vorherige Auftrag fertig ausgeführt ist. Mit einem sehr langen zeitlichen Intervall, in welchem die Daten gefetcht werden, würde diese Visualisierung eventuell Funktionieren.</p>
+        <img class="col-span-8" src="/assets/Process/APIPlotsAnalog1.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Hier der Versuch, etwas schneller voranzukommen. Jeder Strich repräsentiert ein geparktes Auto. Da einige Parkhäuser jedoch sehr gross sind, geht auch das nicht ganz so schnell, da es doch viele Striche pro Intervall sind.</p>
+        <img class="col-span-8" src="/assets/Process/APIPlotsAnalog2.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Vorlage am Screen. Hier repräsentieren die Quadrate die totale Anzahl an verfügbaren Parkplätzen. Je grösser sie sind, desto mehr Parkplätze sind verfügbar. Die Striche stehen wieder für die parkierten Autos, wobei ihre Länge im Verhältnis auf den Abstand vom Mittelpunkt bis an das Quadrat gemappt werden. Da jede Minute gefetcht wird, sind die Unterschiede jeweils nicht so gross und daher schlecht erkennbar.</p>
+        <img class="col-span-8" src="/assets/Process/EndPlottDigital1.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+  
+        <p class="col-span-4">Der obenliegende Code als Plot. Hier wird klar ersichtlich, dass die Unterlage nicht gerade ist. Gleichzeitig machen diese Fehler das Bild visuell extrem spannend. Zum einen die Glitches an und für sich, zum anderen aber auch insbesondere der rechte Glitch mit seinem Farbverlauf und dem Weissraum.</p>
+        <img class="col-span-8" src="/assets/Process/APIPlotsAnalog3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Unterlage wurde ausgebessert! Irgendwie ist es sogar möglich, während eines Plots mit einem anderen Python-AxiDraw Script dazwischen zu funken!! Gut erkennbar an den komischen Linien beim Cityparking Bahnhof. Diese Entstanden unbeabsichtigt, während der Stifthalter zu Hause war und auf den nächsten Fetch wartete.</p>
+        <img class="col-span-8" src="/assets/Process/APIPlotsAnalog4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+
+        <p class="col-span-4">Auch hier hat der Stift irgendwann schlapp gemacht und wurde kurzerhand mit einem anderen ausgetauscht. Aus einer Datenvisualiserungs-Sicht geht das natürlich überhaupt nicht, da die geänderte Farbe einen anderen Informationsgehalt vermitteln sollte. Rein visuell finde ich es hingegen eine spannende Überlegung.</p>
+        <img class="col-span-8" src="/assets/Process/PreasiPlots4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+        <p class="col-span-4">Um das ganze ein wenig Verständlicher zu machen, wurde hier noch eine Legende hinzugefügt. Ebbenfalls ein Screenshot aus der Web-Canvas.</p>
+        <img class="col-span-8" src="/assets/Process/EndPlottDigital2.png" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+
+        <p class="col-span-4">Chaos Pur. Zum einen war der eingespannte Stift nicht ideal um zu plotten, da die Tinte nicht schön gleichmässig floss, zum anderen wurde er wohl zu tief eingespannt, wodurch er immer wieder in berührung mit dem Papier kam. Ausserdem scheint mein Start Punkt oder die Canvas grösse hier nicht mit dem Plot übereinzustimmen. Die Legende sollte in 3 Zeilen aufgeteilt sein, wurde hier aber immer wieder an derselben Stelle überschrieben.</p>
+        <img class="col-span-8" src="/assets/Process/PreasiPlots6.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Perspektivenwechsel.</p>
+        <img class="col-span-8" src="/assets/Process/PreasiPlots5.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+        <p class="col-span-4">Farbe in Farbe. Interessant zu sehen wie sich der Stift irgendwann erholt hat und wieder schöne Linien plottet.</p>
+        <img class="col-span-8" src="/assets/Process/PreasiPlots3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+
+
     </div>
+
+        <div class="grid grid-cols-subgrid col-span-12 p-4 gap-2 bg-blue-400">
+        <h1 class="col-span-12 underline font-bold text-xl">HIGHRES</h1>
+        </div>
+
+        <div class=" grid grid-cols-subgrid col-span-12 bg-blue-400 p-4 gap-2">
+            <img class="col-span-4 h-80" src="assets/HighRes/MetallLicht13.JPG" alt="" />
+            <img class="col-span-4 h-80" src="assets/HighRes/MetallLicht23.JPG" alt="" />
+            <img class="col-span-4 h-80" src="assets/HighRes/MetallLicht15.JPG" alt="" />
+            <img class="col-span-4 h-80 w-full" src="assets/HighRes/RectDemo.png" alt="" />
+            <img class="col-span-4 h-80 w-full" src="assets/HighRes/ScreenNumbers.png" alt="" />
+            <img class="col-span-4 h-80 w-full" src="assets/HighRes/RectFetch.png" alt="" />
+            <img class="col-span-4 h-170 w-full" src="assets/HighRes/MetallLicht5.JPG" alt="" />
+            <img class="col-span-4 h-170 w-full" src="assets/HighRes/MetallLicht4.JPG" alt="" />
+            <img class="col-span-4 h-170 w-full" src="assets/HighRes/MetallLicht7.JPG" alt="" />
+            <img class="col-span-4 h-80 w-full" src="/assets/Process/APIPlotsAnalog3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+            <img class="col-span-4 h-80 w-full" src="/assets/Process/PreasiPlots3.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" />
+            <img class="col-span-4 h-80 w-full" src="/assets/Process/APIPlotsAnalog4.jpg" alt="Datenvisualisierung der Parkhäuser in St.Gallen" /> 
+
+             <h1 class="col-span-12 text-lg font-bold underline">Reflexion 4. Sprint</h1>
+
+            <p class="col-span-2">Was war mein Sprintziel und habe ich es erreicht?</p>
+            <p class="col-span-2">Welche Vignetten sind entstanden?</p>
+            <p class="col-span-2">Was habe ich über meinen Skill gelernt?</p>
+            <p class="col-span-2">Was hat nicht funktioniert oder blockiert mich?</p>
+            <p class="col-span-2">Was habe ich aus dem Mentorat mit dem Fachmentor mitgenommen?</p>
+            <p class="col-span-2">Was ist mein Sprintziel für die nächste Woche?</p>
+
+            <p class="col-span-2">Für die letzte Woche wollte ich es unbedingt noch hinkriegen, live Daten via API zu plotten. Dazu beschäftigte mich die Code Fragmentierung, welche ich verstehen und beginnen will zu brauchen. Ich verstehe die Logik und das Ziel hinter der Fragmentierung, bin aber noch nicht so sicher im Umgang damit. Das live plotten hat dafür super funktioniert!</p>
+
+            <p class="col-span-2">Live Daten zu Plotten, Code beginnen zu Fragmentieren und eine einigermassen Funktionierende Visualisierung zu finden.</p>
+
+            <p class="col-span-2">Man kann während eines Live Plots (sicherlich während der Stift sich in der Home-Position befindet) einen zweiten Python AxiDraw Script aufrufen und sogleich ausführen!!</p>
+
+            <p class="col-span-2">Bei der Fragmentierung bin ich mir noch nicht ganz sicher wann ich was mitgebe, und wie ich es schaffe, komplett alleinstehende Funktionen zu schreiben, welche man direkt mit anderen Daten/Inputs verwenden könnte.</p>
+
+            <p class="col-span-2">Das Ziel bei der Fragmentierung sollte stets sein, alle Teile komplett unabhängig zu schreiben, was sie wiedervertbar macht, ohne dass sie angepasst werden müssen. Das es eine gute Überlegung wäre, eine eigene kleine Library mit solchen Funktionen zu erstellen. Dazu müsste man ein separates File führen (am besten mit GitHub verknüpft) und immer wenn man eine neue Funktion geschrieben hat, in dem File eintragen!</p>
+
+            <p class="col-span-2">Die Ferien zu geniessen und doch noch ein wenig Datenrecherche zu betreiben!</p>  
+            
+        </div>
+
 
 
     <script src="/sketches/sketch.js"></script>
