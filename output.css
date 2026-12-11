@@ -261,18 +261,6 @@
   .h-80 {
     height: calc(var(--spacing) * 80);
   }
-  .h-81 {
-    height: calc(var(--spacing) * 81);
-  }
-  .h-83 {
-    height: calc(var(--spacing) * 83);
-  }
-  .h-85 {
-    height: calc(var(--spacing) * 85);
-  }
-  .h-100 {
-    height: calc(var(--spacing) * 100);
-  }
   .h-150 {
     height: calc(var(--spacing) * 150);
   }
